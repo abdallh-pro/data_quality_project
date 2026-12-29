@@ -1,0 +1,9 @@
+reasons,count
+amount_mismatch,100
+invalid_quantity,79
+invalid_amount,70
+missing_customer_id,70
+duplicate_order_id,45
+invalid_status,40
+invalid_date,35
+invalid_unit_price,30
